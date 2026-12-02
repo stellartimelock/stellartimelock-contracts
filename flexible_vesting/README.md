@@ -28,12 +28,13 @@ cargo test -p flexible_vesting
 cargo build -p flexible_vesting --release --target wasm32v1-none
 ```
 
-The `fast-clock` feature (1 day = 120 s, 1 hour = 5 s) is a TESTNET-ONLY
-build for exercising multi-day rules live. Never deploy it to mainnet.
+The `fast-clock` feature (1 day = 120 s, 1 hour = 5 s) is a testing-only
+build for exercising multi-day rules quickly. Never deploy it to mainnet.
 
-## Deployments
+## Deployment (mainnet)
 
-| Network | Build | Contract id | WASM sha256 |
-|---|---|---|---|
-| Testnet | release | `CA7F6IZ57GRNPJZO235Z6PG4EHXN7YV72FA6TLF4WKR2RM4QO5BKF6CM` | `955270360c639db8bb3aa348372a285a28217a3223040321162fb9a5a8041c21` |
-| Mainnet | — | not deployed | — |
+| Contract id | WASM sha256 |
+|---|---|
+| [`CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I`](https://stellar.expert/explorer/public/contract/CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I) | `50097cd59e34792e11dc9cc28ecce569eb03fcbc85b023a130b080f3baf16337` |
+
+Live on Stellar mainnet. The app screen for Flexible Vesting is coming soon.
